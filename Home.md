@@ -1,4 +1,132 @@
-Welcome to the Korbyn wiki!
+# Links: 
+Project List 
 
-![Annotation 2024-02-07 133525](https://github.com/Dargth/Korbyn/assets/134186794/ad53ad3e-2d3e-4405-bf54-7a2feae835f3)
+[Chat GPT](https://chat.openai.com/)
 
+[Chat GPT YT](https://youtu.be/ahnGLM-RC1Y)
+
+[Few Shots](https://arxiv.org/pdf/1904.05046.pdf)
+
+[Network Setup](https://www.youtube.com/watch?v=DGJyh5dK4hU)
+
+[My Network](https://colab.research.google.com/drive/1zzSq83JGmgsAlRXlopmCKesOI7ygOTJt?usp=sharing)
+
+# To Do:
+
+Create project proposal
+
+Share with dug and dru
+
+# Project Proposal:
+
+Few Shot Learning
+So I would like to work with Few shot Learning I see it says Few Shot or one shot Learning I was reading in the description that you are going to use one or few shot learning and I say why not use both for the simple reason not every human face or shape is the same so I say learn to use both since some people could probably use one shot but other may have very similar face shape design or structures to the average population so some will can only use few shot learning and I like the few shot structure and one shot but what is someone has a beard and they shave it or something happens and someone's face doesn’t look the same why don't we work on face shot learning first but then add voice recognition with it and maybe way into the future make it so people can sign in with their heart beat since I believe every person has a unique heartbeat and rate and honestly right now I have been teaching myself AI and how it works so I can teach people how to use AI without know how it works like people drive cars know the basics and thats it so I have some prior knowledge on how AI works just never learning how to train one and right now I know you guys have the one youtube video about few shot learning but [link](https://www.youtube.com/watch?v=4S-XDefSjTM) this youtube video goes a little more into detail and give a more clear explanation about few shot learn with training sets support set and the variable its self 
+
+# Problem Statement:
+
+So I do see a few I guess issue that can come up with few shot learning you can have over 10,000 picture for ted and the bot will still get it wrong on who the person is just because filter or just bad day or even the hair while tom can have 1 picture and can be scot free I do believe in both could work there are just so many things that can go wrong cut their hair car crash disease so maybe work on the Few Shot Idea and maybe add a voice recognition for further accuracy.
+
+Plan:
+
+Maybe combine the NVidia voice recognition with this project and work side by side or I just do research on both.
+
+Issues:
+
+I have a very broad overview on how both work and how to train one its a very new learning experience for me 
+School Computer blocks to much stuff
+
+Unknowables:
+
+A bit of all of it how to train it and like I said I have a very broad overview of the whole thing
+How to replicate apples facial recognition
+
+Completed:
+
+2/7/2024
+
+https://www.youtube.com/watch?v=ny0_sus2A4g
+
+This link is to a youtube video about how the apples uses facial recognition and it talks about 3 part flood illumination to illuminate your face a dot projector to put dots on your face so the infrared camera and detect who its looking at
+
+![Annotation 2024-02-07 133525](https://github.com/Dargth/Korbyn/assets/134186794/9a55e3bf-3237-4f1c-a030-6fdf098affba)
+
+Apple got the idea of facial recognition from the xbox kinect and it makes me think why don’t we do what all place do nowadays with open ai embedding ment instead of creating a new facial recognition why don’t we copies apple facial recognition and modify it to make it work in our standards it could lead to slight issue obviously that would be worked out with training but it could get us 10 steps ahead if we just copy their system instead of trying to create a new one just like how some business start up they don’t change or create a new rule of a game they follow what works for others and start up that way like podcast a lot of youtubers got on podcast and speak to get their face out their for advertisement and let people make clips on them beforehand people would take down or copy right strike these people until one person said he wouldn’t copyright strike people if they make clips about him and he blew up faster than he ever did and now everyone does it I like to look at it like this person is successful why and how can I replicate that or how can I make money of them being successful of course my mother thinks its stupid and I haven’t made money so I have to focus on school for now :/ but this why advertisement business has always sparked an interest in me.
+
+Trying to see how to replicate apple’s facial recognition
+Facial recognition was apparently based off of prime sense
+It was a 3d sensing company in israel bought by apple for 360 million dollars what prime sense was used for originally was for video games 
+As cool as prime sense is I think I need to research how copy apples facial recognition and how to train or use it for myself not the history of facial recognition because that only gives us ideas on how it works or how it used to work so all the information could be very outdated will get back on track now
+
+2/6/2024
+
+SInce I am on my school computer and didn’t bring my normal pc tensor is blocked I tried using visual studio code since I know evan has been using it but I need to install dependencies that require me to be in the browser or I just don’t know how to install the dependencies through visual studio code since all this is very new to me but I was talking to one of my teachers because I suggest to use zapier for a community project in the morning since it is AI related so than a week after my suggestion pdf contacted him and said to try zapier after my suggestion and told him that a new research tool called research rabbit ai is it to be like chat gpt but very much more into detail so I will check it out to see if it can give me a better understanding of this facial recognition.
+
+So I checked out research rabbit and found out that it's not like chat gpt like I was told it is just a bunch of pdf which you can do in google if you search the thing and type after it filetype: pdf and it will only show pdfs but I think the difference is that researcher are uploading this or just smart people to it is a more reliable source of data 
+
+So never mind not to much like chat gpt it is just an AI filled library and it hurts my brain trying to process all of it only issue is all the data is from 2022 and some from 2023 but mostly outdated 
+Found a giant amount of information in hebrew I am using google translate extension to translate it but some of the siamese network has dates back to 1987 thats is just crazy since deep learning and AI wasn’t really a thing until now it is just crazy
+
+This one is on french so rabbit research is really good except for 2 things one it uses wikipedia anyone can edit or just lie about something 2 all the information is usually in a different language but it gets me stuff like ANN and data mining its a lot of stuff I know I went off topic but I am learning a lot I am going to stop messing around now and got back to facial recognition but this tool is really cool.
+I went onto the research rabbit and saw siamese net work it took me to gif hub and there was a youtube [link](https://www.youtube.com/watch?v=SkiNoTrSmQM) and it went into really well detail on it not how it works but the process to create one 
+2/1/2024
+
+So I have been following this youtube video I have had the codes in the past fail just because I miss a letter or add one but can move on I than try the code look it over 20 time it doesn’t work after call back es the do_return without it the code won’t even run on its own it will get to 2805 on it own runtime it just says error I am stuck going to put this down now and switch another siamese network but off python which I con hopefully put into app to make facial recognition that way may not be as good as apple but still should hopefully work but if you got an answer or wanna look at the document directly its at the top of the links named my network any help would be awesome.
+(ps) I tried the AI helper it was giving suggestions at first than after I put the do_return I waited 30 minutes and nothing I don’t think it can find the source of the problem either.
+Talked to a FWCS IT who is familiar with different types of code not tensor he said he will look into it and provided suggestions but will probably move towards the python video since it should be able to go into an app.
+1/31/2024
+So I looked at Siamese network and Convolution network and siamese network is more about just face recognition that is its main thing are face comparing and despairing faces while Convolutional neural networks are more about videos and video quality and creation so they both are good but for face shot siamese seems to more like we would want to use now for cctv or video cam footage CCN is better but now what we are really looking for in this project.
+
+So, today I didn’t have much to say I have a youtube video that is showing me how to make a Siamese network through Tensorflow and following along only thing that happened is a messed the code 3 time by forgetting a key or adding one other than that you can see this code at the under the name my network to see what I did today
+1/30/2024
+More research 
+
+So I was at a stand still didn’t know what to do so I looked at chat gpt and asked it and it described it in a way I haven’t thought of almost all ai has few shot learning just not facial recognition
+ 
+Found this for few shot learning just reworded my question going to ask it one more time samish prompt just reworded with more to the exact detail response
+
+Here is another ai network seems like it would be easier to use but may not be the best one 
+
+
+1/29/2024
+At MIE with my home computer 
+A bit of all of it how to0 train it and like I said I have a very broad overview of the whole thing
+
+
+Watch this with sound on this time last time i had captions and I realize its a lot of math but looks fun
+[Link](https://www.youtube.com/watch?v=hE7eGew4eeg) This link is to another video about Few Shot Learning to get a better idea it was pretty explained in the first video but I don’t think this will hurt
+
+This video is just talking terms almost but goes into way further detail and explains the difference between meta learning and Few Shot learning but they are very similar
+
+I finished my project proposal and watch more of the other youtube about few shot learning 
+And Now I am watching a youtube video on how to speak or present just to get better at presentation and speaking
+1/26/2024
+I brought my Home computer to amp lab so nothing is unrestricted so research should be better
+
+Is the server specs 100V Tesla because they are really good for text to speech or just because they are really good in general?
+Found out opera GX has a built in AI chat bot not as good as Chat GPT but still works fine little slower and data is a little outdated
+ 
+Found out the answer to my question it is a GPU which its main purpose is to accelerate AI that’s why were using this
+You also used the deep learning NVIDIA TESLA V100 FOR NVLINK instead of the all work space one so are you guys creating an AI I would just think to use open AI embedding 
+
+
+
+1/25/2024
+
+Got my Pc Working and spent an Hour on Website since I was behind on that 
+Now researching The Open AI 
+
+I see its programming an AI to see if 2 images are we going to teach it through the google verification the click all the traffic light (probably off topic) or Just helping it Identify whats different from image A and B to find signs of medical issues that need to be addressed or should be known like a tumor or cancer or kidney stones
+
+I watch the video and found out I am just completely wrong it meant for identifying faces I am guess it is so that peoples medical records can be pulled up easier and faster and help the doctors give the right treatments without causing an allergic reaction since AI will be helping. 
+The reason I skim through the first bit of text and took a shot in the dark isn’t to just make things got by faster it is so I can have better prediction skills in a limited amount of time or data because some clients or project because not everything is going to be full explained or you might not have 3 to 7 days to complete something just trying to improve myself in various ways.
+
+I thought I was good at math turns out not
+Also looks like he recorded his voice over a powerpoint document he created
+I watched the whole thing and make a bit of sense but wouldn’t the model do better if it instead of letters it number by with and length of certain feature make take more programming but wouldn’t it lead to a more efficient model instead letters?
+
+I love school Computers 🙂 Makes research just so much more fun at least I can access the internet though
+1/24/2024
+
+My PC time is wrong and can’t access anything 🙂 Restarted it, changed internets and you can only change the time and date if you have administrative power and I am a student so I couldn’t fix this.
+1/22/2024
+Internship Kick off meeting
