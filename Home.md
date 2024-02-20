@@ -42,6 +42,41 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 2/20/2024
+
+![image](https://github.com/Dargth/Korbyn/assets/134186794/8f1496aa-6b4b-45a8-9019-dcc8f7291d54)
+
+I looked this up on my phone and it is a place to find your face on the internet
+
+![image](https://github.com/Dargth/Korbyn/assets/134186794/7eecccd8-d522-419b-922e-04dad827925a)
+
+so Lidar is a thing apples uses for its facial ID Lidar is a system of infared cameras that send light signals to objects and than the signals bounce back like a bat with echo location but how ever long to light takes to come back to you it gives the lidar a good thought on how long tall or wide an object it similar to radar but the big difference is radar gives you a more blocky shape just letting you know that there is something there while lidar gives a more clear image but along with that lidar doesn't work well in the rain or snow since it messed with the light to much.
+
+![image](https://github.com/Dargth/Korbyn/assets/134186794/c588ff1a-ec0d-4dc7-8142-250ef1f3a4c8)
+
+https://www.youtube.com/watch?v=FOxxqVzDaaA
+
+This is the youtube video I used for reference and all of my data on lidar so far.
+
+and now everything is spring away from facial recognition to driving
+
+![image](https://github.com/Dargth/Korbyn/assets/134186794/1173eda5-9413-4007-8d84-150bdae45390)
+
+![image](https://github.com/Dargth/Korbyn/assets/134186794/8daac9af-610a-4365-8040-e040ff91a841)
+
+
+This image is really cool it is explain how apple uses infared to get you face pixels down to 1 millimeter using 30,000 lasers in a little pocket of 1 by 1 by 1 inch and the way they do this is mirrors like the mission impossible laser or the movie where it have 1 laser bouncing off 40 to 50 different mirrors to create hundreds of lasers they do that with this almost block chain and it not all laser because since it is mirrors it has to be programed to be able to read the lasers and after that you get a millimeter by millimeter reading on what it is looking at.
+
+## 2/19/2024
+
+Honest answer I got 3 hours of sleep and slept here not the best look at all
+
+## 2/14/2024
+## 2/13/2024
+## 2/12/2024
+
+* Computer said clock is not up to date so I couldn't do anything 
+
 ## 2/7/2024
 
 https://www.youtube.com/watch?v=ny0_sus2A4g
