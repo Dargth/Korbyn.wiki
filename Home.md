@@ -42,7 +42,17 @@ How to replicate apples facial recognition
 
 ## Completed:
 
-## 2/20/2024
+## 2/21/2024
+
+![image](https://github.com/Dargth/Korbyn/assets/134186794/089b92fa-5d6d-4c86-9242-b61058bb8eef)
+
+Watching some videos this one seems to be the closest on we have but not the same thing since this works on a one model person but we are trying to build a mass model for multiple people looking around to build one from the base but now finding ones that cost money.
+
+![image](https://github.com/Dargth/Korbyn/assets/134186794/9cf45070-8fc9-4cce-8d3d-00451ecacdda)
+
+Found a video showing 
+
+## 2/20/2024/
 
 ![image](https://github.com/Dargth/Korbyn/assets/134186794/8f1496aa-6b4b-45a8-9019-dcc8f7291d54)
 
