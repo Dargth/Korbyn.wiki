@@ -50,7 +50,9 @@ How to replicate apples facial recognition
 
 So I know I am suppose to be researching hugging face and developing an AI for face id but right when we left I did a little more research into lydar and I don't know if you guys do any gaming but I found this horror game where your in a cave and it is really dark and you put on like vr goggles and you use a hand held lidar scanner to see what is around you I know Hugging face but this game is pretty cool the game is Scanner Sombre really cool game and concept haven't played just seen game play but now time to research hugging face 
 
+![image](https://github.com/Dargth/Korbyn/assets/134186794/cdf06bdf-ac4d-4907-89da-9a9dba8832a4)
 
+So I found a face id on face hugging and I tested it so I made it to see my full face and than cover my face for a test and it still said 93% same person 
 
 ## 2/21/2024
 
