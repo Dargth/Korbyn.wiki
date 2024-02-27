@@ -52,7 +52,7 @@ So I know I am suppose to be researching hugging face and developing an AI for f
 
 ![image](https://github.com/Dargth/Korbyn/assets/134186794/cdf06bdf-ac4d-4907-89da-9a9dba8832a4)
 
-So I found a face id on face hugging and I tested it so I made it to see my full face and than cover my face for a test and it still said 93% same person 
+So I found a face id on face hugging and I tested it so I made it to see my full face and than cover my face for a test and it still said 93% same person so either this is the best face id or it isn't to accurate 
 
 ## 2/21/2024
 
