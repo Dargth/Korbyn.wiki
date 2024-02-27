@@ -50,7 +50,9 @@ How to replicate apples facial recognition
 
 So found this is just wrong 2 different people and it said it is the same person
 
+![image](https://github.com/Dargth/Korbyn/assets/134186794/3e51152d-db7b-407e-866e-c19c17db52a1)
 
+So I copied one of the face id that were promising and it is 3000 seconds and nothing :/
 
 ## 2/26/2024
 
