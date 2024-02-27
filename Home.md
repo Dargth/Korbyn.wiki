@@ -44,6 +44,14 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 2/27/2024
+
+![image](https://github.com/Dargth/Korbyn/assets/134186794/fb6bfac0-23c1-43d5-9215-9ec130f41836)
+
+So found this is just wrong 2 different people and it said it is the same person
+
+
+
 ## 2/26/2024
 
 ![image](https://github.com/Dargth/Korbyn/assets/134186794/a5a9018d-3879-41d7-993a-0932edf1d760)
