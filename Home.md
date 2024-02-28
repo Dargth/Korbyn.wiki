@@ -44,6 +44,26 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 2/28/2024
+
+![image](https://github.com/Dargth/Korbyn/assets/134186794/b46a168e-e73b-4629-a8b4-7f424d74d357)
+
+Quote of the day:  Perfection is attained by slow degree; it requires the hand of time (everything take time you won't be good at something right off the go of it time, practice, and dedication pays off)
+
+![image](https://github.com/Dargth/Korbyn/assets/134186794/03c5bad0-a9f4-47e3-a629-f2ac98293836)
+
+So this is the most advance face ID I have seen and it seems to be running off a really fast cpu [Link](https://huggingface.co/spaces/beykun18/Face-ID-Mediapipe) there's the link if you want to test it going to look at the files now
+
+![image](https://github.com/Dargth/Korbyn/assets/134186794/1641bd22-23a0-4fd3-8bf3-4e514da05515)
+
+I think this part of the code is what surprised me I believe it is the part that makes it so the AI locates my face and shows it but really surprised not a lot of code just transformers and min and max length and width and true and if false and it is python but surprisingly not to much code but I have been watching how to code or use hugging face by the company and other people and I do feel lost or not understanding I hear what they are saying but its out of my knowledge on what they mean by everything.
+
+![image](https://github.com/Dargth/Korbyn/assets/134186794/83c5d31a-00eb-43b7-a07f-d1b455a680e3)
+
+Still wrong it said me and evan are the same person when we are not I know the photos are bad quality and makes our skin the same but face is off different hair different jaw line different nose I need one that is right that I can use to research off that one because its giving false hope
+
+Looked on youtube for about 45 minutes on how to do face id on hugging face and nothing so I have to brut force this and learn on the way should have a demo running hope fully soon
+
 ## 2/27/2024
 
 ![image](https://github.com/Dargth/Korbyn/assets/134186794/fb6bfac0-23c1-43d5-9215-9ec130f41836)
