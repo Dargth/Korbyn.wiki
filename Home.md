@@ -48,7 +48,11 @@ How to replicate apples facial recognition
 
 <img width="1920" alt="Stuff" src="https://github.com/Dargth/Korbyn/assets/134186794/cb6e4d8a-63f6-4e94-b8a4-3757063b660d">
 
-I am only 38% of the way there It's a 15 hour course but I think I am taking it a little slow
+I am only 38% of the way there It's a 15 hour course but I think I am taking it a little to slow I also could be just rushing it I dn't know I feel its a little slow so I am going to power through it 
+ 
+<img width="1920" alt="Untitled" src="https://github.com/Dargth/Korbyn/assets/134186794/3cb8160c-151b-4dc9-9078-2e6cb21bd435">
+
+I got to 52% I could get higher should be done by the end of the week
 
 ## 2/28/2024
 
