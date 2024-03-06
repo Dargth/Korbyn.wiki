@@ -52,7 +52,7 @@ I am only 38% of the way there It's a 15 hour course but I think I am taking it 
  
 <img width="1920" alt="Untitled" src="https://github.com/Dargth/Korbyn/assets/134186794/3cb8160c-151b-4dc9-9078-2e6cb21bd435">
 
-I got to 52% I could get higher should be done by the end of the week I did do the number on the percents and it shows that after and hour and half I somehow got 2.10 hours done I don't know maybe I am to smart.
+I got to 52% I could get higher should be done by the end of the week I did do the number on the percents and it shows that after and hour and half I somehow got 2.10 hours done I don't know maybe I am too smart.
 
 ## 2/28/2024
 
