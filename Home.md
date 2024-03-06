@@ -44,6 +44,12 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 3/6/2024
+
+<img width="1920" alt="Stuff" src="https://github.com/Dargth/Korbyn/assets/134186794/cb6e4d8a-63f6-4e94-b8a4-3757063b660d">
+
+I am only 38% of the way there It's a 15 hour course but I think I am taking it a little slow
+
 ## 2/28/2024
 
 ![image](https://github.com/Dargth/Korbyn/assets/134186794/b46a168e-e73b-4629-a8b4-7f424d74d357)
