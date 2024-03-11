@@ -44,6 +44,12 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 3/11/2024
+
+<img width="1920" alt="Untitled" src="https://github.com/Dargth/Korbyn/assets/134186794/73bae0b3-1111-4932-ac35-77bf028a0b23">
+
+Went up to 66% if you do the math from 52% to 66% did 2.1 hours of work
+
 ## 3/6/2024
 
 <img width="1920" alt="Stuff" src="https://github.com/Dargth/Korbyn/assets/134186794/cb6e4d8a-63f6-4e94-b8a4-3757063b660d">
