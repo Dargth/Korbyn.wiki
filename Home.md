@@ -44,6 +44,12 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 3/12/2024
+
+<img width="1920" alt="Smart guy" src="https://github.com/Dargth/Korbyn/assets/134186794/a51af5bc-c949-447a-b304-addbe84afcf4">
+
+SO I was using java script but got burnt out and found this dude and he showed me javascript in a different way and it has made it just easier to learn and figure outing found out var just sucks unless you know the code really well I don't but it makes it easier to understand and even though JavaScript isn't and official code beginner it is just more step to make it more efficient its weird but really cool and used to run powerful system at low memory if you know what your doing.
+
 ## 3/11/2024
 
 <img width="1920" alt="Untitled" src="https://github.com/Dargth/Korbyn/assets/134186794/73bae0b3-1111-4932-ac35-77bf028a0b23">
