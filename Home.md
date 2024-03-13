@@ -42,6 +42,11 @@ School Computer blocks to much stuff
 A bit of all of it how to train it and like I said I have a very broad overview of the whole thing
 How to replicate apples facial recognition
 
+## Doug:
+
+* CS Programming: https://docs.google.com/document/d/10q17GNhxlpMoU5xE742HK6bFnAvZhlXg_8a3FciDJZw/edit
+* Hacking the web playlist: https://www.youtube.com/watch?v=jmgsgjPn1vs&list=PLhixgUqwRTjx2BmNF5-GddyqZcizwLLGP 
+
 ## Completed:
 
 ## 3/13/2024
