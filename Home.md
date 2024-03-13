@@ -44,6 +44,12 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 3/13/2024
+
+<img width="2880" alt="Untitled" src="https://github.com/Dargth/Korbyn/assets/134186794/aee54c62-6861-45db-993b-e289530bdf72">
+
+So, last night I got really bored and decided to go on YouTube and search up java script than I found a guy named Network Chuck and he shows ethical hacking and I found it interesting so I followed his steps and I have a url that takes people to a website site named beef url is different but when someone goes on there I get their IP and device name/model size of it and a bunch of other stuff but not all the information but most of the time if you get the ip you can get everything else and do everything I ask Dre if I could hack my device off the Mac expecting no and got no no big deal using company computers I understand but this stuff is really cool
+
 ## 3/12/2024
 
 <img width="1920" alt="Smart guy" src="https://github.com/Dargth/Korbyn/assets/134186794/a51af5bc-c949-447a-b304-addbe84afcf4">
