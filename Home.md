@@ -49,6 +49,12 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 3/19/2024
+
+<img width="2304" alt="stuff" src="https://github.com/Dargth/Korbyn/assets/134186794/aa86c424-3955-417a-84fc-ce0ed766c1a0">
+
+So today I taught myself code and some stuff about ip addresses but I was tired and burnt out from not only work but at ample they had me talk to a guy from IT which I love talking to the dude he treated it as an internship I got his number we were talking about hacking and firewalls just stuff in that area but we talk for a good 30 minutes that does take a bit out of me to a point I am fine if I am talking all day because I am doing the same task but switching from them and a little lack of sleep made work a little harder I still did Javascript but I feel I did less than normal I don't know I just always want to show up at 100% or 110% and today I didn't I guess I feel guilty in my self for not hitting 100% ut I did get work done didn't fall asleep bought coffee the second I heard I was talking to someone because I was low on sleep and having a good conversation takes a lot out of you but I did get work done.
+
 ## 3/13/2024
 
 <img width="2880" alt="Untitled" src="https://github.com/Dargth/Korbyn/assets/134186794/aee54c62-6861-45db-993b-e289530bdf72">
