@@ -53,7 +53,7 @@ How to replicate apples facial recognition
 
 <img width="2304" alt="g24" src="https://github.com/Dargth/Korbyn/assets/134186794/8a8e9920-8efc-4aa9-8834-d65320ec7bc7">
 
-So I have a lot of data on my computer so I want to Find a way of moving while its encrypted so I found this build you own iCloud to share data [YT](https://www.youtube.com/watch?v=xBIowQ0WaR8&t=3s) figured it could help me share storage around easier to make things go by faster and easier than doing a lot lot of repeated steps along with doing coding and went down a rabbit hole of ips and router again need to stop doing that but went from 80% o 85% in coding its pretty sad numbers it says I did 40 minutes of coding :/ 
+So I have a lot of data on my computer so I want to Find a way of moving while its encrypted so I found this build you own iCloud to share data [YT](https://www.youtube.com/watch?v=xBIowQ0WaR8&t=3s) figured it could help me share storage around easier to make things go by faster and easier than doing a lot lot of repeated steps along with doing coding and went down a rabbit hole of ips and router again need to stop doing that but went from 80% o 85% in coding its pretty sad numbers it says I did 40 minutes of coding :/ JavaScript
 
 ## 3/19/2024
 
