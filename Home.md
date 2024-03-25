@@ -49,7 +49,7 @@ How to replicate apples facial recognition
 
 ## Completed:
 
-##3/25/2024
+## 3/25/2024
 
 <img width="2304" alt="g24" src="https://github.com/Dargth/Korbyn/assets/134186794/8a8e9920-8efc-4aa9-8834-d65320ec7bc7">
 
