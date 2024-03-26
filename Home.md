@@ -59,6 +59,10 @@ Got bored at school and was awake and found out clever is in harm of sql the sch
 
 Finished Javascript took me longer than I wanted but it is done now going to research ai model and use some on GitHub
 
+<img width="1015" alt="csa" src="https://github.com/Dargth/Korbyn/assets/134186794/c863f44e-ece9-459b-a981-4042a48b980a">
+
+Going to see how to use tens flow first than tomorrow do the courses
+
 ## 3/25/2024
 
 <img width="2304" alt="g24" src="https://github.com/Dargth/Korbyn/assets/134186794/8a8e9920-8efc-4aa9-8834-d65320ec7bc7">
