@@ -61,6 +61,10 @@ Got bored at school and was awake and found out clever is in harm of sql the sch
 
 So I have a lot of data on my computer so I want to Find a way of moving while its encrypted so I found this build you own iCloud to share data [YT](https://www.youtube.com/watch?v=xBIowQ0WaR8&t=3s) figured it could help me share storage around easier to make things go by faster and easier than doing a lot lot of repeated steps along with doing coding and went down a rabbit hole of ips and router again need to stop doing that but went from 80% o 85% in coding its pretty sad numbers it says I did 40 minutes of coding :/ JavaScript
 
+<img width="2304" alt="dtygjhv" src="https://github.com/Dargth/Korbyn/assets/134186794/27bafb84-1410-48d9-ab09-a681995aed62">
+
+Finished Javascript took me longer than I wanted but it is done now going to research ai model and use some on GitHub
+
 ## 3/19/2024
 
 <img width="2304" alt="stuff" src="https://github.com/Dargth/Korbyn/assets/134186794/aa86c424-3955-417a-84fc-ce0ed766c1a0">
