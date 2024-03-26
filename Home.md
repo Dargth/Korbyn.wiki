@@ -49,6 +49,12 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 3/26/2024 
+
+![image](https://github.com/Dargth/Korbyn/assets/134186794/6367a1bc-704d-4b88-a6da-99465de5b0c7)
+
+Got bored at school and was awake and found out clever is in harm of sql the school sever can be hacked using an sql well I had more faith than that but for obvious I won't test or exploit this to get admin power because jail time but it is entertaining to look at and means I shouldn't trust any private information on here :/ its funny but sad kinda disappointing 
+
 ## 3/25/2024
 
 <img width="2304" alt="g24" src="https://github.com/Dargth/Korbyn/assets/134186794/8a8e9920-8efc-4aa9-8834-d65320ec7bc7">
