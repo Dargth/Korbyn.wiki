@@ -49,6 +49,12 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 3/27/2024
+
+<img width="2166" alt="bvfcd" src="https://github.com/Dargth/Korbyn/assets/134186794/5679fa77-d85e-4b7c-8448-220ac805d590">
+
+Was looking up node after doing some Node Research and the first few second of a video says learn this if you like money and I do love money but have been learn some of it and as a side project might build a home lab at my house through Azure just because why not might only have free time on this coming up Tuesday since I work Wednesday to Saturday and Friday and Saturday are both 9 hour shift so Sunday will mostly likely be unproductive since I need the sleep for school and work on Monday but should have some it done by that Saturday so half a week should be possible but you never know especially since I will dive deep into cyber security since I have used beef from Linode to get my phones ip send my phone alerts random picture get control of all its chrome tabs but beef is a little out dated (3 years) but was still really fun to mess around with and sql injection and found out sql is not just for injections its a lot bigger and probably will figure out Microsoft sql since its a popular company 
+
 ## 3/26/2024 
 
 ![image](https://github.com/Dargth/Korbyn/assets/134186794/6367a1bc-704d-4b88-a6da-99465de5b0c7)
