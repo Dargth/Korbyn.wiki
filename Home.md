@@ -53,7 +53,7 @@ How to replicate apples facial recognition
 
 <img width="960" alt="fghj" src="https://github.com/Dargth/Korbyn/assets/134186794/25c52af6-9ac0-433a-9176-2f331941267f">
 
-went from 53% to 23% on node and installed node on this computer we had v20.12.1 and now in my free time I am going to in my free time learn how to code with chat gpt
+went from 53% to 23% on node and installed node on this computer we had v20.12.1 and now in my free time I am going to learn how to code with chat gpt
 
 ## 3/27/2024
 
