@@ -49,6 +49,11 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 4/10/2024
+
+<img width="1920" alt="hgtfrds" src="https://github.com/Dargth/Korbyn/assets/134186794/8ec73658-da04-44cc-9649-229111fae9a2">
+
+did some more node did use another computure so I couldn't mess with the node in the mac mini but got from 53% to 69% did get cut short for something in amplab but was a good day.
 ## 4/9/2024 
 
 <img width="960" alt="fghj" src="https://github.com/Dargth/Korbyn/assets/134186794/25c52af6-9ac0-433a-9176-2f331941267f">
