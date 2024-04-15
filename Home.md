@@ -49,6 +49,14 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 4/15/2024
+
+So before I do anything want me to do custom side bars instead of this long page was messing around with it on another repository 
+
+<img width="2304" alt="rfewdsxa" src="https://github.com/Dargth/Korbyn/assets/134186794/08385c5c-f3bc-4f02-aed3-8f739ce788a0">
+
+So I was bored and though api keys can't be that hard one yt video and yay not I got stuck half way through watch the you video [Link](https://www.youtube.com/watch?v=4qNwoAAfnk4) 5 times and edited the code and got stuck I don't know if it was the Anaconda Navigator I was trying to use for tensor flow but dev wasn't working than con figuration was defined or getting a call back from openAI and after a bit I took a break maybe Longer than I should have like 15 minutes but I ran a debugger doesn't say anything is wrong but I may have installed the dependency wrong or if others are conflicting but I am stuck check open ai api tracker and it says the api hasn't been used so I am at a lost. 
+
 ## 4/10/2024
 
 <img width="1920" alt="hgtfrds" src="https://github.com/Dargth/Korbyn/assets/134186794/8ec73658-da04-44cc-9649-229111fae9a2">
