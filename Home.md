@@ -49,6 +49,12 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 4/16/2024
+
+<img width="1920" alt="hygtfrdxs" src="https://github.com/Dargth/Korbyn/assets/134186794/07b4a240-3df4-47e9-802c-30aac727d634">
+
+more coding
+
 ## 4/15/2024
 
 So before I do anything want me to do custom side bars instead of this long page was messing around with it on another repository 
