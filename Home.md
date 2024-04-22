@@ -49,6 +49,12 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 4/22/2024
+
+<img width="2304" alt="htgrfedws" src="https://github.com/Dargth/Korbyn/assets/134186794/bc5a9cd4-d9ae-494b-9c1c-ef0f93d1f735">
+
+I wanted to hack my phone so I tried downloading parrot to be hit with you need other stuff to read than I dowloaded virtual box and than parrot and the took a while to download but tomorrow I should be able to use it and hack my phone.
+
 ## 4/16/2024
 
 <img width="1920" alt="hygtfrdxs" src="https://github.com/Dargth/Korbyn/assets/134186794/07b4a240-3df4-47e9-802c-30aac727d634">
