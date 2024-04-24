@@ -51,7 +51,10 @@ How to replicate apples facial recognition
 
 ## 4/24/2024 
 
+/Users/macmini4/Downloads/gvcdxs\.png
+
 Completed the node js course and I am now starting the Express.js courses 
+
 ## 4/23/2024
 
 didn't do much but code not a lot to talk about 
