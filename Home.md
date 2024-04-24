@@ -51,11 +51,13 @@ How to replicate apples facial recognition
 
 ## 4/24/2024 
 
-/Users/macmini4/Downloads/gvcdxs\.png
+
 
 Completed the node js course and I am now starting the Express.js courses 
 
 ## 4/23/2024
+
+<img width="2304" alt="gvcdxs" src="https://github.com/Dargth/Korbyn/assets/134186794/011de964-ecb4-4e51-9939-d8d6de27bd4b">
 
 didn't do much but code not a lot to talk about 
 
