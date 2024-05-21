@@ -49,6 +49,10 @@ How to replicate apples facial recognition
 
 ## Completed:
 
+## 5/21/2024
+
+Did more research on the new chat gpt and sent a thing to gpt sales team a message basically asking hey is there anyway I can sit down with you on this and go into way further detail for api though to see if it viable for MIE and my biggest question if they respond is they have a recall on this new ai for recalling everything is there a way to get it to recall all the information a patient has says or done and do a recall to our llama didn't say in the question will the recall connect to our llama didn't know if you wanted me to say we are using llama for all the patience information but would like to ask if it could do a call back and give all the data from a certain person and describe what they are doing mood and etc again it I a very low possibility on them actually responding to this message and willing g to talk I explain I doing this as personal research to see if it viable for a company and I doing this on my own and not on behalf of this company or anyone associated within it but chat gpt 4o lets hope it is better than rabbit or the ai webcam assistant because those were uh let downs.
+
 ## 5/20/2024
 
 ![image](https://github.com/Dargth/Korbyn/assets/134186794/0f127e46-84dd-4365-8474-38004f84486b)
